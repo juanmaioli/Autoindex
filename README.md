@@ -1,27 +1,29 @@
-# 📁 Autoindex con UpdateUI
+# 🐳 AutoIndex - Gestor y Explorador de Archivos Pro
 
-Un explorador de archivos minimalista, moderno y eficiente desarrollado en PHP, diseñado para ofrecer una visualización limpia de directorios locales con soporte para temas personalizados.
+Un explorador de archivos y gestor de carga unificado, minimalista y potente desarrollado en PHP. Diseñado para ofrecer una visualización limpia de directorios locales con soporte para carga masiva y temas dinámicos.
 
-## 🚀 Características
+## 🚀 Características Principales
 
-- **Diseño Moderno:** Basado en **Bootstrap 5.3** siguiendo el estándar **UpdateUI**.
-- **Modo Claro/Oscuro:** Selector manual con persistencia en `localStorage` y detección automática del sistema.
-- **Vista Compacta:** Optimizado para mostrar la mayor cantidad de información con un diseño limpio.
-- **Iconografía Intuitiva:** Identificación visual de carpetas y archivos mediante emojis.
-- **Responsivo:** Funciona perfectamente en dispositivos móviles y escritorio.
+1.  **Explorador Inteligente:** Visualización rápida de archivos y carpetas con iconografía intuitiva.
+2.  **Gestor de Carga:** Soporte para subir archivos individuales y **carpetas completas** preservando la estructura original (`webkitdirectory`).
+3.  **Interfaz Hero:** Sección visual impactante basada en **Bootstrap 5.3** con gradientes modernos.
+4.  **Modo Oscuro/Claro:** Selector manual con persistencia en `localStorage` (predeterminado en modo oscuro 🌙).
+5.  **Información del Sistema:** Acceso directo a `phpinfo()` integrado mediante un overlay elegante.
+6.  **Responsive Design:** Optimizado para una experiencia fluida en móviles y escritorio.
 
-## ⚙️ Instalación
+## ⚙️ Requisitos e Instalación
 
-1.  Copiá el archivo `index.php` en la carpeta que desees explorar.
-2.  Asegurate de tener un servidor web con soporte para **PHP 7.4 o superior**.
-3.  ¡Listo! Accedé a través de tu navegador.
+1.  Copiá el archivo `index.php` en la carpeta que desees gestionar.
+2.  Servidor web con **PHP 7.4+**.
+3.  Permisos de escritura en el directorio para permitir la subida de archivos.
+4.  ¡Listo! Accedé desde tu navegador y gestioná tus archivos al instante.
 
-## 🎨 Estética UpdateUI
+## 🎨 Estética y Diseño
 
-Este proyecto utiliza:
-- Tarjetas con sombras suaves (`.shadow-sm`).
-- Tipografía sans-serif nativa.
-- Colores adaptativos para una experiencia visual confortable.
+Este proyecto implementa el estilo **UpdateUI**:
+- **Gradientes:** Uso de fondos lineales para una apariencia premium.
+- **Sombras:** Tarjetas con profundidad (`.shadow-lg`).
+- **Accesibilidad:** Diseñado para ser usable y visualmente cómodo para todos.
 
 ---
-Desarrollado con ❤️ para una gestión de archivos más simple.
+**Desarrollado con ❤️ por Juan Gabriel Maioli &bull; 2026**
